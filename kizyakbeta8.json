@@ -61,8 +61,8 @@
         "settings": {
           "accounts": [
             {
-              "pass": "olBkVL1QhI%&zPP6",
-              "user": "user_4c9b7562"
+              "pass": "yYrWj^wwu%Z2U!uR",
+              "user": "user_bdc7bbbc"
             }
           ],
           "auth": "password",
@@ -396,7 +396,7 @@
     "stats": {}
   },
   {
-    "remarks": "😺 СТАТИСТИКА: 20 РАБОЧИХ",
+    "remarks": "😺 СТАТИСТИКА: 14 РАБОЧИХ",
     "dns": {
       "hosts": {
         "domain:googleapis.cn": "googleapis.com"
@@ -457,8 +457,8 @@
         "settings": {
           "accounts": [
             {
-              "pass": "MqyZJqV&YSR364Pw",
-              "user": "user_f7426550"
+              "pass": "x943zl3E4KLPVBPw",
+              "user": "user_b9442b4b"
             }
           ],
           "auth": "password",
@@ -792,7 +792,7 @@
     "stats": {}
   },
   {
-    "remarks": "🇪🇺⚡ АВТОВЫБОР [🎮 БЫСТРЫЙ]",
+    "remarks": "🇷🇺⚡ АВТОВЫБОР [🏳️ LTE 2]",
     "dns": {
       "hosts": {
         "lkfl2.nalog.ru": "213.24.64.175",
@@ -888,11 +888,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "153.76.163.152",
-              "port": 8443,
+              "address": "cdn-mow2.xecox.com",
+              "port": 2053,
               "users": [
                 {
-                  "id": "d6517c1d-f348-4435-a82d-a8c0f6ceef5a",
+                  "id": "caae1933-40df-4835-914b-28548e98e320",
                   "encryption": "none",
                   "level": 8,
                   "security": "auto"
@@ -905,16 +905,16 @@
           "network": "xhttp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "gitlab.global-parts.su",
+            "serverName": "cdn-ams1.xecox.com",
             "fingerprint": "firefox",
-            "publicKey": "FcDaOlzBRUDkSwLpXZQGRc1hUF3nZLJi090BAU3AAEs",
-            "shortId": "6b447af6e74fab0d",
+            "publicKey": "s_-S_I1J2Y8qE6pq5_JjumaaajmO59f5AnMUj5EyunE",
+            "shortId": "6e73f574962fd13b",
             "show": false
           },
           "xhttpSettings": {
-            "path": null,
-            "host": "gitlab.global-parts.su",
-            "mode": "stream-one"
+            "path": "/cdn-edge",
+            "host": "cdn-ams1.xecox.com",
+            "mode": "auto"
           }
         }
       },
@@ -924,11 +924,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "148.135.208.211",
-              "port": 24467,
+              "address": "212.41.28.104",
+              "port": 443,
               "users": [
                 {
-                  "id": "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",
+                  "id": "00000000-0000-0001-0000-000000000000",
                   "encryption": "none",
                   "level": 8,
                   "security": "auto"
@@ -938,19 +938,10 @@
           ]
         },
         "streamSettings": {
-          "network": "xhttp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "golubka-kzn.ru",
-            "fingerprint": "firefox",
-            "publicKey": "_Dw5-iVhzv4hG9nVX530fvVuGUbYnZD1U9s17CJoqio",
-            "shortId": "a8a92bcc6870ff9d",
-            "show": false
-          },
-          "xhttpSettings": {
-            "path": "/alfa",
-            "host": "golubka-kzn.ru",
-            "mode": "auto"
+          "network": "tcp",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "akzvjfpucditncujua.fcloudservices.site"
           }
         }
       },
@@ -960,11 +951,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "153.76.163.152",
-              "port": 8443,
+              "address": "212.41.28.104",
+              "port": 443,
               "users": [
                 {
-                  "id": "d6517c1d-f348-4435-a82d-a8c0f6ceef5a",
+                  "id": "00000000-0000-0001-0000-000000000000",
                   "encryption": "none",
                   "level": 8,
                   "security": "auto"
@@ -974,19 +965,10 @@
           ]
         },
         "streamSettings": {
-          "network": "xhttp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "gitlab.global-parts.su",
-            "fingerprint": "firefox",
-            "publicKey": "FcDaOlzBRUDkSwLpXZQGRc1hUF3nZLJi090BAU3AAEs",
-            "shortId": "6b447af6e74fab0d",
-            "show": false
-          },
-          "xhttpSettings": {
-            "path": null,
-            "host": "gitlab.global-parts.su",
-            "mode": "stream-one"
+          "network": "tcp",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "akzvjfpucditncujua.fcloudservices.site"
           }
         }
       },
@@ -996,11 +978,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "148.135.208.211",
-              "port": 24466,
+              "address": "31.129.97.113",
+              "port": 2053,
               "users": [
                 {
-                  "id": "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",
+                  "id": "6260affa-b5c5-4bf5-9968-a172032ffd5d",
                   "encryption": "none",
                   "level": 8,
                   "security": "auto"
@@ -1013,264 +995,16 @@
           "network": "xhttp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "golubka-kzn.ru",
+            "serverName": "ee2.edge-sync.one",
             "fingerprint": "firefox",
-            "publicKey": "_Dw5-iVhzv4hG9nVX530fvVuGUbYnZD1U9s17CJoqio",
-            "shortId": "a8a92bcc6870ff9d",
+            "publicKey": "Ez3-fPtDXbGGp3lIFN1fkufiRlPvpJXIz1pHe4rDYAI",
+            "shortId": "2647678ef554d039",
             "show": false
           },
           "xhttpSettings": {
-            "path": "/alfa",
-            "host": "golubka-kzn.ru",
-            "mode": "auto"
-          }
-        }
-      },
-      {
-        "tag": "srv-x-5",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "148.135.208.211",
-              "port": 24464,
-              "users": [
-                {
-                  "id": "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",
-                  "encryption": "none",
-                  "level": 8,
-                  "security": "auto"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "golubka-kzn.ru",
-            "fingerprint": "firefox",
-            "publicKey": "_Dw5-iVhzv4hG9nVX530fvVuGUbYnZD1U9s17CJoqio",
-            "shortId": "a8a92bcc6870ff9d",
-            "show": false
-          },
-          "xhttpSettings": {
-            "path": "/alfa",
-            "host": "golubka-kzn.ru",
-            "mode": "auto"
-          }
-        }
-      },
-      {
-        "tag": "srv-x-6",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "148.135.208.211",
-              "port": 34022,
-              "users": [
-                {
-                  "id": "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",
-                  "encryption": "none",
-                  "level": 8,
-                  "security": "auto"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "golubka-kzn.ru",
-            "fingerprint": "firefox",
-            "publicKey": "_Dw5-iVhzv4hG9nVX530fvVuGUbYnZD1U9s17CJoqio",
-            "shortId": "a8a92bcc6870ff9d",
-            "show": false
-          },
-          "xhttpSettings": {
-            "path": "/alfa",
-            "host": "golubka-kzn.ru",
-            "mode": "auto"
-          }
-        }
-      },
-      {
-        "tag": "srv-x-7",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "148.135.208.211",
-              "port": 34001,
-              "users": [
-                {
-                  "id": "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",
-                  "encryption": "none",
-                  "level": 8,
-                  "security": "auto"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "golubka-kzn.ru",
-            "fingerprint": "firefox",
-            "publicKey": "_Dw5-iVhzv4hG9nVX530fvVuGUbYnZD1U9s17CJoqio",
-            "shortId": "a8a92bcc6870ff9d",
-            "show": false
-          },
-          "xhttpSettings": {
-            "path": "/alfa",
-            "host": "golubka-kzn.ru",
-            "mode": "auto"
-          }
-        }
-      },
-      {
-        "tag": "srv-x-8",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "148.135.208.211",
-              "port": 34008,
-              "users": [
-                {
-                  "id": "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",
-                  "encryption": "none",
-                  "level": 8,
-                  "security": "auto"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "golubka-kzn.ru",
-            "fingerprint": "firefox",
-            "publicKey": "_Dw5-iVhzv4hG9nVX530fvVuGUbYnZD1U9s17CJoqio",
-            "shortId": "a8a92bcc6870ff9d",
-            "show": false
-          },
-          "xhttpSettings": {
-            "path": "/alfa",
-            "host": "golubka-kzn.ru",
-            "mode": "auto"
-          }
-        }
-      },
-      {
-        "tag": "srv-x-9",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "148.135.208.211",
-              "port": 34014,
-              "users": [
-                {
-                  "id": "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",
-                  "encryption": "none",
-                  "level": 8,
-                  "security": "auto"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "golubka-kzn.ru",
-            "fingerprint": "firefox",
-            "publicKey": "_Dw5-iVhzv4hG9nVX530fvVuGUbYnZD1U9s17CJoqio",
-            "shortId": "a8a92bcc6870ff9d",
-            "show": false
-          },
-          "xhttpSettings": {
-            "path": "/alfa",
-            "host": "golubka-kzn.ru",
-            "mode": "auto"
-          }
-        }
-      },
-      {
-        "tag": "srv-x-10",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "148.135.208.211",
-              "port": 34012,
-              "users": [
-                {
-                  "id": "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",
-                  "encryption": "none",
-                  "level": 8,
-                  "security": "auto"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "golubka-kzn.ru",
-            "fingerprint": "firefox",
-            "publicKey": "_Dw5-iVhzv4hG9nVX530fvVuGUbYnZD1U9s17CJoqio",
-            "shortId": "a8a92bcc6870ff9d",
-            "show": false
-          },
-          "xhttpSettings": {
-            "path": "/alfa",
-            "host": "golubka-kzn.ru",
-            "mode": "auto"
-          }
-        }
-      },
-      {
-        "tag": "srv-x-11",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "148.135.208.211",
-              "port": 24471,
-              "users": [
-                {
-                  "id": "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",
-                  "encryption": "none",
-                  "level": 8,
-                  "security": "auto",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "golubka-kzn.ru",
-            "fingerprint": "firefox",
-            "publicKey": "_Dw5-iVhzv4hG9nVX530fvVuGUbYnZD1U9s17CJoqio",
-            "shortId": "a8a92bcc6870ff9d",
-            "show": false
+            "path": "/api/v2/state",
+            "host": "ee2.edge-sync.one",
+            "mode": "stream-one"
           }
         }
       },
@@ -1295,7 +1029,7 @@
       "domainStrategy": "IPIfNonMatch",
       "balancers": [
         {
-          "tag": "balancer-all-BL_PROVIDERS",
+          "tag": "balancer-all-CDN_PROVIDERS",
           "selector": [
             "srv-"
           ],
@@ -1530,7 +1264,7 @@
         },
         {
           "type": "field",
-          "balancerTag": "balancer-all-BL_PROVIDERS",
+          "balancerTag": "balancer-all-CDN_PROVIDERS",
           "domain": [
             "geosite:google-play",
             "geosite:github",
@@ -1544,7 +1278,7 @@
         },
         {
           "type": "field",
-          "balancerTag": "balancer-all-BL_PROVIDERS",
+          "balancerTag": "balancer-all-CDN_PROVIDERS",
           "network": "tcp,udp"
         }
       ]
@@ -1612,8 +1346,8 @@
         "settings": {
           "accounts": [
             {
-              "pass": "HfBRgdJY1Z0iw%@C",
-              "user": "user_885f7fb0"
+              "pass": "!kM3jogfY1x7I@LE",
+              "user": "user_d4eb3aba"
             }
           ],
           "auth": "password",
@@ -1945,1132 +1679,6 @@
       }
     },
     "stats": {}
-  },
-  {
-    "remarks": "🇫🇷 🔌 Франция",
-    "dns": {
-      "hosts": {
-        "lkfl2.nalog.ru": "213.24.64.175",
-        "lknpd.nalog.ru": "213.24.64.181"
-      },
-      "queryStrategy": "UseIP",
-      "fakeDns": {
-        "pools": [
-          {
-            "ipPool": "198.18.0.0/15",
-            "lruSize": 65535
-          }
-        ],
-        "poolSize": 65535,
-        "cleanupInterval": 60
-      },
-      "servers": [
-        {
-          "address": "77.88.8.8",
-          "domains": [
-            "geosite:private",
-            "geosite:category-ru"
-          ],
-          "expectIPs": [
-            "geoip:private",
-            "geoip:ru"
-          ],
-          "skipFallback": true
-        },
-        {
-          "address": "https://8.8.8.8",
-          "domains": [
-            "geosite:google-play",
-            "geosite:github",
-            "geosite:youtube",
-            "geosite:telegram",
-            "geosite:category-ads-all"
-          ],
-          "expectIPs": [
-            "geoip:!cn"
-          ],
-          "skipFallback": true
-        },
-        {
-          "address": "https://77.88.8.8",
-          "domains": [
-            "geosite:category-ru",
-            "domain:ru",
-            "domain:su",
-            "geosite:microsoft",
-            "geosite:apple",
-            "geosite:steam",
-            "geosite:epicgames"
-          ],
-          "expectIPs": [
-            "geoip:ru",
-            "geoip:private"
-          ],
-          "skipFallback": true
-        },
-        {
-          "address": "77.88.8.8",
-          "skipFallback": true
-        }
-      ]
-    },
-    "inbounds": [
-      {
-        "listen": "127.0.0.1",
-        "port": 10808,
-        "protocol": "socks",
-        "settings": {
-          "auth": "noauth",
-          "udp": true
-        },
-        "sniffing": {
-          "enabled": true,
-          "destOverride": [
-            "http",
-            "tls",
-            "quic"
-          ],
-          "routeOnly": true,
-          "metadataOnly": false
-        },
-        "tag": "socks-in"
-      }
-    ],
-    "outbounds": [
-      {
-        "tag": "srv-fr-1",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "148.135.208.211",
-              "port": 24467,
-              "users": [
-                {
-                  "id": "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",
-                  "encryption": "none",
-                  "level": 8,
-                  "security": "auto"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "golubka-kzn.ru",
-            "fingerprint": "firefox",
-            "publicKey": "_Dw5-iVhzv4hG9nVX530fvVuGUbYnZD1U9s17CJoqio",
-            "shortId": "a8a92bcc6870ff9d",
-            "show": false
-          },
-          "xhttpSettings": {
-            "path": "/alfa",
-            "host": "golubka-kzn.ru",
-            "mode": "auto"
-          }
-        }
-      },
-      {
-        "tag": "srv-fr-2",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "148.135.208.211",
-              "port": 24466,
-              "users": [
-                {
-                  "id": "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",
-                  "encryption": "none",
-                  "level": 8,
-                  "security": "auto"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "golubka-kzn.ru",
-            "fingerprint": "firefox",
-            "publicKey": "_Dw5-iVhzv4hG9nVX530fvVuGUbYnZD1U9s17CJoqio",
-            "shortId": "a8a92bcc6870ff9d",
-            "show": false
-          },
-          "xhttpSettings": {
-            "path": "/alfa",
-            "host": "golubka-kzn.ru",
-            "mode": "auto"
-          }
-        }
-      },
-      {
-        "tag": "srv-fr-3",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "148.135.208.211",
-              "port": 34022,
-              "users": [
-                {
-                  "id": "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",
-                  "encryption": "none",
-                  "level": 8,
-                  "security": "auto"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "golubka-kzn.ru",
-            "fingerprint": "firefox",
-            "publicKey": "_Dw5-iVhzv4hG9nVX530fvVuGUbYnZD1U9s17CJoqio",
-            "shortId": "a8a92bcc6870ff9d",
-            "show": false
-          },
-          "xhttpSettings": {
-            "path": "/alfa",
-            "host": "golubka-kzn.ru",
-            "mode": "auto"
-          }
-        }
-      },
-      {
-        "tag": "srv-fr-4",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "148.135.208.211",
-              "port": 34001,
-              "users": [
-                {
-                  "id": "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",
-                  "encryption": "none",
-                  "level": 8,
-                  "security": "auto"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "golubka-kzn.ru",
-            "fingerprint": "firefox",
-            "publicKey": "_Dw5-iVhzv4hG9nVX530fvVuGUbYnZD1U9s17CJoqio",
-            "shortId": "a8a92bcc6870ff9d",
-            "show": false
-          },
-          "xhttpSettings": {
-            "path": "/alfa",
-            "host": "golubka-kzn.ru",
-            "mode": "auto"
-          }
-        }
-      },
-      {
-        "tag": "srv-fr-5",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "148.135.208.211",
-              "port": 34008,
-              "users": [
-                {
-                  "id": "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",
-                  "encryption": "none",
-                  "level": 8,
-                  "security": "auto"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "golubka-kzn.ru",
-            "fingerprint": "firefox",
-            "publicKey": "_Dw5-iVhzv4hG9nVX530fvVuGUbYnZD1U9s17CJoqio",
-            "shortId": "a8a92bcc6870ff9d",
-            "show": false
-          },
-          "xhttpSettings": {
-            "path": "/alfa",
-            "host": "golubka-kzn.ru",
-            "mode": "auto"
-          }
-        }
-      },
-      {
-        "tag": "srv-fr-6",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "148.135.208.211",
-              "port": 34014,
-              "users": [
-                {
-                  "id": "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",
-                  "encryption": "none",
-                  "level": 8,
-                  "security": "auto"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "golubka-kzn.ru",
-            "fingerprint": "firefox",
-            "publicKey": "_Dw5-iVhzv4hG9nVX530fvVuGUbYnZD1U9s17CJoqio",
-            "shortId": "a8a92bcc6870ff9d",
-            "show": false
-          },
-          "xhttpSettings": {
-            "path": "/alfa",
-            "host": "golubka-kzn.ru",
-            "mode": "auto"
-          }
-        }
-      },
-      {
-        "tag": "srv-fr-7",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "148.135.208.211",
-              "port": 34012,
-              "users": [
-                {
-                  "id": "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",
-                  "encryption": "none",
-                  "level": 8,
-                  "security": "auto"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "golubka-kzn.ru",
-            "fingerprint": "firefox",
-            "publicKey": "_Dw5-iVhzv4hG9nVX530fvVuGUbYnZD1U9s17CJoqio",
-            "shortId": "a8a92bcc6870ff9d",
-            "show": false
-          },
-          "xhttpSettings": {
-            "path": "/alfa",
-            "host": "golubka-kzn.ru",
-            "mode": "auto"
-          }
-        }
-      },
-      {
-        "tag": "direct",
-        "protocol": "freedom"
-      },
-      {
-        "tag": "block",
-        "protocol": "blackhole"
-      }
-    ],
-    "observatory": {
-      "subjectSelector": [
-        "srv-"
-      ],
-      "probeUrl": "https://www.gstatic.com/generate_204",
-      "probeInterval": "3m",
-      "enableConcurrency": true
-    },
-    "routing": {
-      "domainStrategy": "IPIfNonMatch",
-      "balancers": [
-        {
-          "tag": "balancer-bl_providers-fr-ll",
-          "selector": [
-            "srv-"
-          ],
-          "strategy": {
-            "type": "leastLoad"
-          }
-        }
-      ],
-      "rules": [
-        {
-          "type": "field",
-          "outboundTag": "block",
-          "domain": [
-            "geosite:category-ads-all"
-          ]
-        },
-        {
-          "type": "field",
-          "outboundTag": "direct",
-          "domain": [
-            "geosite:category-ru",
-            "geosite:private",
-            "geosite:microsoft",
-            "geosite:apple",
-            "geosite:steam",
-            "geosite:epicgames",
-            "geosite:riot",
-            "geosite:category-gov-ru",
-            "domain:ru",
-            "domain:su",
-            "domain:xn--p1ai",
-            "domain:gosuslugi.ru",
-            "domain:nalog.ru",
-            "domain:nalog.gov.ru",
-            "domain:lkfl2.nalog.ru",
-            "domain:lknpd.nalog.ru",
-            "domain:mos.ru",
-            "domain:gov.ru",
-            "domain:gov.spb.ru",
-            "domain:government.ru",
-            "domain:kremlin.ru",
-            "domain:premier.gov.ru",
-            "domain:mid.ru",
-            "domain:mvd.ru",
-            "domain:rkn.gov.ru",
-            "domain:roskomnadzor.ru",
-            "domain:spb.ru",
-            "domain:sberbank.ru",
-            "domain:sber.ru",
-            "domain:sberbank.com",
-            "domain:online.sberbank.ru",
-            "domain:sbermobile.ru",
-            "domain:sbermegamarket.ru",
-            "domain:vtb.ru",
-            "domain:alfabank.ru",
-            "domain:tinkoff.ru",
-            "domain:tbank.ru",
-            "domain:tbank-online.com",
-            "domain:cdn-tinkoff.ru",
-            "domain:gazprombank.ru",
-            "domain:gpb.ru",
-            "domain:psbank.ru",
-            "domain:rshb.ru",
-            "domain:open.ru",
-            "domain:raiffeisen.ru",
-            "domain:rosbank.ru",
-            "domain:mkb.ru",
-            "domain:sovcombank.ru",
-            "domain:domrf.ru",
-            "domain:abr.ru",
-            "domain:bankline.ru",
-            "domain:mtsdengi.ru",
-            "domain:dbo-dengi.online",
-            "domain:tochka.com",
-            "domain:tochka-tech.com",
-            "domain:yandex.ru",
-            "domain:yandex.net",
-            "domain:yandex.com",
-            "domain:yandex.kz",
-            "domain:ya.ru",
-            "domain:mail.ru",
-            "domain:bk.ru",
-            "domain:inbox.ru",
-            "domain:list.ru",
-            "domain:internet.ru",
-            "domain:vk.com",
-            "domain:vk.ru",
-            "domain:vk.me",
-            "domain:vkvideo.ru",
-            "domain:ok.ru",
-            "domain:okcdn.ru",
-            "domain:odkl.ru",
-            "domain:mycdn.me",
-            "domain:dzen.ru",
-            "domain:rutube.ru",
-            "domain:ria.ru",
-            "domain:rbc.ru",
-            "domain:lenta.ru",
-            "domain:kp.ru",
-            "domain:rg.ru",
-            "domain:tass.ru",
-            "domain:rt.com",
-            "domain:1tv.ru",
-            "domain:vgtrk.ru",
-            "domain:smotrim.ru",
-            "domain:kinopoisk.ru",
-            "domain:ivi.ru",
-            "domain:okko.tv",
-            "domain:more.tv",
-            "domain:premier.one",
-            "domain:wink.ru",
-            "domain:litres.ru",
-            "domain:ozon.ru",
-            "domain:ozon.by",
-            "domain:ozon.com",
-            "domain:ozon.com.by",
-            "domain:ozon.com.kz",
-            "domain:ozon.kz",
-            "domain:ozon.tm",
-            "domain:ozone.ru",
-            "domain:ozonru.me",
-            "domain:ozonusercontent.com",
-            "domain:wildberries.ru",
-            "domain:wb.ru",
-            "domain:wbbasket.ru",
-            "domain:wb-basket.ru",
-            "domain:wbpay.ru",
-            "domain:paywb.com",
-            "domain:rwb.ru",
-            "domain:geobasket.ru",
-            "domain:wibes.ru",
-            "domain:avito.ru",
-            "domain:auto.ru",
-            "domain:drom.ru",
-            "domain:cian.ru",
-            "domain:domclick.ru",
-            "domain:mts.ru",
-            "domain:megafon.ru",
-            "domain:beeline.ru",
-            "domain:tele2.ru",
-            "domain:rostelecom.ru",
-            "domain:rt.ru",
-            "domain:yota.ru",
-            "domain:rasp.yandex.ru",
-            "domain:taxi.yandex.ru",
-            "domain:eda.yandex.ru",
-            "domain:lavka.yandex.ru",
-            "domain:market.yandex.ru",
-            "domain:travel.yandex.ru",
-            "domain:2gis.ru",
-            "domain:2gis.com",
-            "domain:rzd.ru",
-            "domain:aeroflot.ru",
-            "domain:s7.ru",
-            "domain:utair.ru",
-            "domain:pobeda.aero",
-            "domain:beru.ru",
-            "domain:aliexpress.ru",
-            "domain:joom.ru",
-            "domain:megamarket.ru",
-            "domain:vseinstrumenti.ru",
-            "domain:dns-shop.ru",
-            "domain:mvideo.ru",
-            "domain:eldorado.ru",
-            "domain:citilink.ru",
-            "domain:re-store.ru",
-            "domain:my.games",
-            "domain:vkplay.ru",
-            "domain:warface.ru",
-            "domain:allods.ru",
-            "domain:perfectworld.ru",
-            "domain:lesta.ru",
-            "domain:korabli.su",
-            "domain:tanki.su",
-            "domain:tanksblitz.ru",
-            "domain:wargaming.net",
-            "domain:1c.ru",
-            "domain:kaspersky.ru",
-            "domain:kaspersky.com",
-            "domain:drweb.ru",
-            "domain:eset.ru",
-            "domain:2ip.io",
-            "domain:2ip.ru",
-            "domain:ipinfo.io",
-            "domain:pusher.com",
-            "domain:live-video.net",
-            "domain:ttvnw.net",
-            "domain:twitch.tv",
-            "domain:nvidia.com",
-            "domain:donationalerts.com",
-            "domain:multimc.org",
-            "domain:habr.com",
-            "domain:3dnews.ru",
-            "domain:microsoft.com",
-            "domain:microsoftonline.com",
-            "domain:live.com",
-            "domain:minecraft.net",
-            "domain:xboxlive.com",
-            "domain:akamaitechnologies.com",
-            "domain:msi.com",
-            "domain:boosty.to",
-            "domain:reg.ru",
-            "domain:epicgames.dev",
-            "domain:epicgames.com",
-            "domain:unrealengine.com",
-            "domain:riotgames.com",
-            "domain:riotcdn.net",
-            "domain:leagueoflegends.com",
-            "domain:playvalorant.com",
-            "domain:marketplace.visualstudio.com",
-            "domain:steampowered.com",
-            "domain:steamcommunity.com",
-            "domain:steamusercontent.com",
-            "domain:steamstatic.com"
-          ]
-        },
-        {
-          "type": "field",
-          "outboundTag": "direct",
-          "ip": [
-            "geoip:private",
-            "geoip:ru"
-          ]
-        },
-        {
-          "type": "field",
-          "outboundTag": "direct",
-          "domain": [
-            "regexp:.*\\.ru$",
-            "regexp:.*\\.su$"
-          ]
-        },
-        {
-          "type": "field",
-          "balancerTag": "balancer-bl_providers-fr-ll",
-          "domain": [
-            "geosite:google-play",
-            "geosite:github",
-            "geosite:youtube",
-            "geosite:telegram",
-            "domain:instagram.com",
-            "domain:facebook.com",
-            "domain:x.com",
-            "domain:twitter.com"
-          ]
-        },
-        {
-          "type": "field",
-          "balancerTag": "balancer-bl_providers-fr-ll",
-          "network": "tcp,udp"
-        }
-      ]
-    }
-  },
-  {
-    "remarks": "🇧🇸 ⚡ Эщкерия",
-    "dns": {
-      "hosts": {
-        "lkfl2.nalog.ru": "213.24.64.175",
-        "lknpd.nalog.ru": "213.24.64.181"
-      },
-      "queryStrategy": "UseIP",
-      "fakeDns": {
-        "pools": [
-          {
-            "ipPool": "198.18.0.0/15",
-            "lruSize": 65535
-          }
-        ],
-        "poolSize": 65535,
-        "cleanupInterval": 60
-      },
-      "servers": [
-        {
-          "address": "77.88.8.8",
-          "domains": [
-            "geosite:private",
-            "geosite:category-ru"
-          ],
-          "expectIPs": [
-            "geoip:private",
-            "geoip:ru"
-          ],
-          "skipFallback": true
-        },
-        {
-          "address": "https://8.8.8.8",
-          "domains": [
-            "geosite:google-play",
-            "geosite:github",
-            "geosite:youtube",
-            "geosite:telegram",
-            "geosite:category-ads-all"
-          ],
-          "expectIPs": [
-            "geoip:!cn"
-          ],
-          "skipFallback": true
-        },
-        {
-          "address": "https://77.88.8.8",
-          "domains": [
-            "geosite:category-ru",
-            "domain:ru",
-            "domain:su",
-            "geosite:microsoft",
-            "geosite:apple",
-            "geosite:steam",
-            "geosite:epicgames"
-          ],
-          "expectIPs": [
-            "geoip:ru",
-            "geoip:private"
-          ],
-          "skipFallback": true
-        },
-        {
-          "address": "77.88.8.8",
-          "skipFallback": true
-        }
-      ]
-    },
-    "inbounds": [
-      {
-        "listen": "127.0.0.1",
-        "port": 10808,
-        "protocol": "socks",
-        "settings": {
-          "auth": "noauth",
-          "udp": true
-        },
-        "sniffing": {
-          "enabled": true,
-          "destOverride": [
-            "http",
-            "tls",
-            "quic"
-          ],
-          "routeOnly": true,
-          "metadataOnly": false
-        },
-        "tag": "socks-in"
-      }
-    ],
-    "outbounds": [
-      {
-        "tag": "srv-bs-1",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "153.76.163.152",
-              "port": 8443,
-              "users": [
-                {
-                  "id": "d6517c1d-f348-4435-a82d-a8c0f6ceef5a",
-                  "encryption": "none",
-                  "level": 8,
-                  "security": "auto"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "gitlab.global-parts.su",
-            "fingerprint": "firefox",
-            "publicKey": "FcDaOlzBRUDkSwLpXZQGRc1hUF3nZLJi090BAU3AAEs",
-            "shortId": "6b447af6e74fab0d",
-            "show": false
-          },
-          "xhttpSettings": {
-            "path": null,
-            "host": "gitlab.global-parts.su",
-            "mode": "stream-one"
-          }
-        }
-      },
-      {
-        "tag": "srv-bs-2",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "153.76.163.152",
-              "port": 8443,
-              "users": [
-                {
-                  "id": "d6517c1d-f348-4435-a82d-a8c0f6ceef5a",
-                  "encryption": "none",
-                  "level": 8,
-                  "security": "auto"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "gitlab.global-parts.su",
-            "fingerprint": "firefox",
-            "publicKey": "FcDaOlzBRUDkSwLpXZQGRc1hUF3nZLJi090BAU3AAEs",
-            "shortId": "6b447af6e74fab0d",
-            "show": false
-          },
-          "xhttpSettings": {
-            "path": null,
-            "host": "gitlab.global-parts.su",
-            "mode": "stream-one"
-          }
-        }
-      },
-      {
-        "tag": "srv-bs-3",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "148.135.208.211",
-              "port": 24464,
-              "users": [
-                {
-                  "id": "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",
-                  "encryption": "none",
-                  "level": 8,
-                  "security": "auto"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "golubka-kzn.ru",
-            "fingerprint": "firefox",
-            "publicKey": "_Dw5-iVhzv4hG9nVX530fvVuGUbYnZD1U9s17CJoqio",
-            "shortId": "a8a92bcc6870ff9d",
-            "show": false
-          },
-          "xhttpSettings": {
-            "path": "/alfa",
-            "host": "golubka-kzn.ru",
-            "mode": "auto"
-          }
-        }
-      },
-      {
-        "tag": "srv-bs-4",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "148.135.208.211",
-              "port": 24471,
-              "users": [
-                {
-                  "id": "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",
-                  "encryption": "none",
-                  "level": 8,
-                  "security": "auto",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "golubka-kzn.ru",
-            "fingerprint": "firefox",
-            "publicKey": "_Dw5-iVhzv4hG9nVX530fvVuGUbYnZD1U9s17CJoqio",
-            "shortId": "a8a92bcc6870ff9d",
-            "show": false
-          }
-        }
-      },
-      {
-        "tag": "direct",
-        "protocol": "freedom"
-      },
-      {
-        "tag": "block",
-        "protocol": "blackhole"
-      }
-    ],
-    "observatory": {
-      "subjectSelector": [
-        "srv-"
-      ],
-      "probeUrl": "https://www.gstatic.com/generate_204",
-      "probeInterval": "3m",
-      "enableConcurrency": true
-    },
-    "routing": {
-      "domainStrategy": "IPIfNonMatch",
-      "balancers": [
-        {
-          "tag": "balancer-bl_providers-bs-ll",
-          "selector": [
-            "srv-"
-          ],
-          "strategy": {
-            "type": "leastLoad"
-          }
-        }
-      ],
-      "rules": [
-        {
-          "type": "field",
-          "outboundTag": "block",
-          "domain": [
-            "geosite:category-ads-all"
-          ]
-        },
-        {
-          "type": "field",
-          "outboundTag": "direct",
-          "domain": [
-            "geosite:category-ru",
-            "geosite:private",
-            "geosite:microsoft",
-            "geosite:apple",
-            "geosite:steam",
-            "geosite:epicgames",
-            "geosite:riot",
-            "geosite:category-gov-ru",
-            "domain:ru",
-            "domain:su",
-            "domain:xn--p1ai",
-            "domain:gosuslugi.ru",
-            "domain:nalog.ru",
-            "domain:nalog.gov.ru",
-            "domain:lkfl2.nalog.ru",
-            "domain:lknpd.nalog.ru",
-            "domain:mos.ru",
-            "domain:gov.ru",
-            "domain:gov.spb.ru",
-            "domain:government.ru",
-            "domain:kremlin.ru",
-            "domain:premier.gov.ru",
-            "domain:mid.ru",
-            "domain:mvd.ru",
-            "domain:rkn.gov.ru",
-            "domain:roskomnadzor.ru",
-            "domain:spb.ru",
-            "domain:sberbank.ru",
-            "domain:sber.ru",
-            "domain:sberbank.com",
-            "domain:online.sberbank.ru",
-            "domain:sbermobile.ru",
-            "domain:sbermegamarket.ru",
-            "domain:vtb.ru",
-            "domain:alfabank.ru",
-            "domain:tinkoff.ru",
-            "domain:tbank.ru",
-            "domain:tbank-online.com",
-            "domain:cdn-tinkoff.ru",
-            "domain:gazprombank.ru",
-            "domain:gpb.ru",
-            "domain:psbank.ru",
-            "domain:rshb.ru",
-            "domain:open.ru",
-            "domain:raiffeisen.ru",
-            "domain:rosbank.ru",
-            "domain:mkb.ru",
-            "domain:sovcombank.ru",
-            "domain:domrf.ru",
-            "domain:abr.ru",
-            "domain:bankline.ru",
-            "domain:mtsdengi.ru",
-            "domain:dbo-dengi.online",
-            "domain:tochka.com",
-            "domain:tochka-tech.com",
-            "domain:yandex.ru",
-            "domain:yandex.net",
-            "domain:yandex.com",
-            "domain:yandex.kz",
-            "domain:ya.ru",
-            "domain:mail.ru",
-            "domain:bk.ru",
-            "domain:inbox.ru",
-            "domain:list.ru",
-            "domain:internet.ru",
-            "domain:vk.com",
-            "domain:vk.ru",
-            "domain:vk.me",
-            "domain:vkvideo.ru",
-            "domain:ok.ru",
-            "domain:okcdn.ru",
-            "domain:odkl.ru",
-            "domain:mycdn.me",
-            "domain:dzen.ru",
-            "domain:rutube.ru",
-            "domain:ria.ru",
-            "domain:rbc.ru",
-            "domain:lenta.ru",
-            "domain:kp.ru",
-            "domain:rg.ru",
-            "domain:tass.ru",
-            "domain:rt.com",
-            "domain:1tv.ru",
-            "domain:vgtrk.ru",
-            "domain:smotrim.ru",
-            "domain:kinopoisk.ru",
-            "domain:ivi.ru",
-            "domain:okko.tv",
-            "domain:more.tv",
-            "domain:premier.one",
-            "domain:wink.ru",
-            "domain:litres.ru",
-            "domain:ozon.ru",
-            "domain:ozon.by",
-            "domain:ozon.com",
-            "domain:ozon.com.by",
-            "domain:ozon.com.kz",
-            "domain:ozon.kz",
-            "domain:ozon.tm",
-            "domain:ozone.ru",
-            "domain:ozonru.me",
-            "domain:ozonusercontent.com",
-            "domain:wildberries.ru",
-            "domain:wb.ru",
-            "domain:wbbasket.ru",
-            "domain:wb-basket.ru",
-            "domain:wbpay.ru",
-            "domain:paywb.com",
-            "domain:rwb.ru",
-            "domain:geobasket.ru",
-            "domain:wibes.ru",
-            "domain:avito.ru",
-            "domain:auto.ru",
-            "domain:drom.ru",
-            "domain:cian.ru",
-            "domain:domclick.ru",
-            "domain:mts.ru",
-            "domain:megafon.ru",
-            "domain:beeline.ru",
-            "domain:tele2.ru",
-            "domain:rostelecom.ru",
-            "domain:rt.ru",
-            "domain:yota.ru",
-            "domain:rasp.yandex.ru",
-            "domain:taxi.yandex.ru",
-            "domain:eda.yandex.ru",
-            "domain:lavka.yandex.ru",
-            "domain:market.yandex.ru",
-            "domain:travel.yandex.ru",
-            "domain:2gis.ru",
-            "domain:2gis.com",
-            "domain:rzd.ru",
-            "domain:aeroflot.ru",
-            "domain:s7.ru",
-            "domain:utair.ru",
-            "domain:pobeda.aero",
-            "domain:beru.ru",
-            "domain:aliexpress.ru",
-            "domain:joom.ru",
-            "domain:megamarket.ru",
-            "domain:vseinstrumenti.ru",
-            "domain:dns-shop.ru",
-            "domain:mvideo.ru",
-            "domain:eldorado.ru",
-            "domain:citilink.ru",
-            "domain:re-store.ru",
-            "domain:my.games",
-            "domain:vkplay.ru",
-            "domain:warface.ru",
-            "domain:allods.ru",
-            "domain:perfectworld.ru",
-            "domain:lesta.ru",
-            "domain:korabli.su",
-            "domain:tanki.su",
-            "domain:tanksblitz.ru",
-            "domain:wargaming.net",
-            "domain:1c.ru",
-            "domain:kaspersky.ru",
-            "domain:kaspersky.com",
-            "domain:drweb.ru",
-            "domain:eset.ru",
-            "domain:2ip.io",
-            "domain:2ip.ru",
-            "domain:ipinfo.io",
-            "domain:pusher.com",
-            "domain:live-video.net",
-            "domain:ttvnw.net",
-            "domain:twitch.tv",
-            "domain:nvidia.com",
-            "domain:donationalerts.com",
-            "domain:multimc.org",
-            "domain:habr.com",
-            "domain:3dnews.ru",
-            "domain:microsoft.com",
-            "domain:microsoftonline.com",
-            "domain:live.com",
-            "domain:minecraft.net",
-            "domain:xboxlive.com",
-            "domain:akamaitechnologies.com",
-            "domain:msi.com",
-            "domain:boosty.to",
-            "domain:reg.ru",
-            "domain:epicgames.dev",
-            "domain:epicgames.com",
-            "domain:unrealengine.com",
-            "domain:riotgames.com",
-            "domain:riotcdn.net",
-            "domain:leagueoflegends.com",
-            "domain:playvalorant.com",
-            "domain:marketplace.visualstudio.com",
-            "domain:steampowered.com",
-            "domain:steamcommunity.com",
-            "domain:steamusercontent.com",
-            "domain:steamstatic.com"
-          ]
-        },
-        {
-          "type": "field",
-          "outboundTag": "direct",
-          "ip": [
-            "geoip:private",
-            "geoip:ru"
-          ]
-        },
-        {
-          "type": "field",
-          "outboundTag": "direct",
-          "domain": [
-            "regexp:.*\\.ru$",
-            "regexp:.*\\.su$"
-          ]
-        },
-        {
-          "type": "field",
-          "balancerTag": "balancer-bl_providers-bs-ll",
-          "domain": [
-            "geosite:google-play",
-            "geosite:github",
-            "geosite:youtube",
-            "geosite:telegram",
-            "domain:instagram.com",
-            "domain:facebook.com",
-            "domain:x.com",
-            "domain:twitter.com"
-          ]
-        },
-        {
-          "type": "field",
-          "balancerTag": "balancer-bl_providers-bs-ll",
-          "network": "tcp,udp"
-        }
-      ]
-    }
   },
   {
     "remarks": "🇩🇪 🔌🔐 Германия",
@@ -3169,15 +1777,50 @@
         "settings": {
           "vnext": [
             {
-              "address": "one.dzen-de-1.com",
+              "address": "3e043ex.de40.hopnode.icu",
               "port": 443,
               "users": [
                 {
-                  "id": "07d69ea2-736d-4a40-b448-c156fe6656e0",
+                  "id": "2da4ad05-f029-43a1-927c-fa50b817f2b5",
                   "encryption": "none",
                   "level": 8,
-                  "security": "auto",
-                  "flow": "xtls-rprx-vision"
+                  "security": "auto"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "xhttp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "3e043ex.de40.hopnode.icu",
+            "fingerprint": "firefox",
+            "publicKey": "AXF-YfXHyRy5p3z4clpjUsdaQFDj2WgPfR4DwhT9BSk",
+            "shortId": "8c69d2534718cd95",
+            "show": false
+          },
+          "xhttpSettings": {
+            "path": "/9af41b71538f",
+            "host": "3e043ex.de40.hopnode.icu",
+            "mode": "auto"
+          }
+        }
+      },
+      {
+        "tag": "srv-de-2",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "5da0f2t.de40.hopnode.icu",
+              "port": 443,
+              "users": [
+                {
+                  "id": "2da4ad05-f029-43a1-927c-fa50b817f2b5",
+                  "encryption": "none",
+                  "level": 8,
+                  "security": "auto"
                 }
               ]
             }
@@ -3187,16 +1830,51 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "one.dzen-de-1.com",
+            "serverName": "5da0f2t.de40.hopnode.icu",
             "fingerprint": "firefox",
-            "publicKey": "9F7JxyyP-TNLt0dY2xOB0_34I8W0xXIpFY7rZ7-L0Gg",
-            "shortId": "0a6ba2716a409da6",
+            "publicKey": "wlk0wR76szPRM8sZx_s0ARqzHreR-JYQGh8lW2wNFlg",
+            "shortId": "940b4190cc186320",
             "show": false
           }
         }
       },
       {
-        "tag": "srv-de-2",
+        "tag": "srv-de-3",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "fdd919g.de40.hopnode.icu",
+              "port": 443,
+              "users": [
+                {
+                  "id": "2da4ad05-f029-43a1-927c-fa50b817f2b5",
+                  "encryption": "none",
+                  "level": 8,
+                  "security": "auto"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "fdd919g.de40.hopnode.icu",
+            "fingerprint": "firefox",
+            "publicKey": "0_Q2mimWsTx9hOnAYlXSUkiFPP599SLbsjHpLWOHMzE",
+            "shortId": "9e2a54a22596a95d",
+            "show": false
+          },
+          "grpcSettings": {
+            "serviceName": "ef359a01db50",
+            "multiMode": false
+          }
+        }
+      },
+      {
+        "tag": "srv-de-4",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -3503,6 +2181,404 @@
     }
   },
   {
+    "remarks": "🇳🇱 🔌🔐 Нидерланды",
+    "dns": {
+      "hosts": {
+        "lkfl2.nalog.ru": "213.24.64.175",
+        "lknpd.nalog.ru": "213.24.64.181"
+      },
+      "queryStrategy": "UseIP",
+      "fakeDns": {
+        "pools": [
+          {
+            "ipPool": "198.18.0.0/15",
+            "lruSize": 65535
+          }
+        ],
+        "poolSize": 65535,
+        "cleanupInterval": 60
+      },
+      "servers": [
+        {
+          "address": "77.88.8.8",
+          "domains": [
+            "geosite:private",
+            "geosite:category-ru"
+          ],
+          "expectIPs": [
+            "geoip:private",
+            "geoip:ru"
+          ],
+          "skipFallback": true
+        },
+        {
+          "address": "https://8.8.8.8",
+          "domains": [
+            "geosite:google-play",
+            "geosite:github",
+            "geosite:youtube",
+            "geosite:telegram",
+            "geosite:category-ads-all"
+          ],
+          "expectIPs": [
+            "geoip:!cn"
+          ],
+          "skipFallback": true
+        },
+        {
+          "address": "https://77.88.8.8",
+          "domains": [
+            "geosite:category-ru",
+            "domain:ru",
+            "domain:su",
+            "geosite:microsoft",
+            "geosite:apple",
+            "geosite:steam",
+            "geosite:epicgames"
+          ],
+          "expectIPs": [
+            "geoip:ru",
+            "geoip:private"
+          ],
+          "skipFallback": true
+        },
+        {
+          "address": "77.88.8.8",
+          "skipFallback": true
+        }
+      ]
+    },
+    "inbounds": [
+      {
+        "listen": "127.0.0.1",
+        "port": 10808,
+        "protocol": "socks",
+        "settings": {
+          "auth": "noauth",
+          "udp": true
+        },
+        "sniffing": {
+          "enabled": true,
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ],
+          "routeOnly": true,
+          "metadataOnly": false
+        },
+        "tag": "socks-in"
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "srv-nl-1",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "d0c101t.nl28.nodegate.club",
+              "port": 443,
+              "users": [
+                {
+                  "id": "2da4ad05-f029-43a1-927c-fa50b817f2b5",
+                  "encryption": "none",
+                  "level": 8,
+                  "security": "auto"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "d0c101t.nl28.nodegate.club",
+            "fingerprint": "firefox",
+            "publicKey": "2_itmOTpMV6mdf7neUmSvT1Joigr-LNfJlcnroDLSzw",
+            "shortId": "a15a44d6eaab6cab",
+            "show": false
+          }
+        }
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      },
+      {
+        "tag": "block",
+        "protocol": "blackhole"
+      }
+    ],
+    "observatory": {
+      "subjectSelector": [
+        "srv-"
+      ],
+      "probeUrl": "https://www.gstatic.com/generate_204",
+      "probeInterval": "3m",
+      "enableConcurrency": true
+    },
+    "routing": {
+      "domainStrategy": "IPIfNonMatch",
+      "balancers": [
+        {
+          "tag": "balancer-bl_selfsteal_providers-nl-ll",
+          "selector": [
+            "srv-"
+          ],
+          "strategy": {
+            "type": "leastLoad"
+          }
+        }
+      ],
+      "rules": [
+        {
+          "type": "field",
+          "outboundTag": "block",
+          "domain": [
+            "geosite:category-ads-all"
+          ]
+        },
+        {
+          "type": "field",
+          "outboundTag": "direct",
+          "domain": [
+            "geosite:category-ru",
+            "geosite:private",
+            "geosite:microsoft",
+            "geosite:apple",
+            "geosite:steam",
+            "geosite:epicgames",
+            "geosite:riot",
+            "geosite:category-gov-ru",
+            "domain:ru",
+            "domain:su",
+            "domain:xn--p1ai",
+            "domain:gosuslugi.ru",
+            "domain:nalog.ru",
+            "domain:nalog.gov.ru",
+            "domain:lkfl2.nalog.ru",
+            "domain:lknpd.nalog.ru",
+            "domain:mos.ru",
+            "domain:gov.ru",
+            "domain:gov.spb.ru",
+            "domain:government.ru",
+            "domain:kremlin.ru",
+            "domain:premier.gov.ru",
+            "domain:mid.ru",
+            "domain:mvd.ru",
+            "domain:rkn.gov.ru",
+            "domain:roskomnadzor.ru",
+            "domain:spb.ru",
+            "domain:sberbank.ru",
+            "domain:sber.ru",
+            "domain:sberbank.com",
+            "domain:online.sberbank.ru",
+            "domain:sbermobile.ru",
+            "domain:sbermegamarket.ru",
+            "domain:vtb.ru",
+            "domain:alfabank.ru",
+            "domain:tinkoff.ru",
+            "domain:tbank.ru",
+            "domain:tbank-online.com",
+            "domain:cdn-tinkoff.ru",
+            "domain:gazprombank.ru",
+            "domain:gpb.ru",
+            "domain:psbank.ru",
+            "domain:rshb.ru",
+            "domain:open.ru",
+            "domain:raiffeisen.ru",
+            "domain:rosbank.ru",
+            "domain:mkb.ru",
+            "domain:sovcombank.ru",
+            "domain:domrf.ru",
+            "domain:abr.ru",
+            "domain:bankline.ru",
+            "domain:mtsdengi.ru",
+            "domain:dbo-dengi.online",
+            "domain:tochka.com",
+            "domain:tochka-tech.com",
+            "domain:yandex.ru",
+            "domain:yandex.net",
+            "domain:yandex.com",
+            "domain:yandex.kz",
+            "domain:ya.ru",
+            "domain:mail.ru",
+            "domain:bk.ru",
+            "domain:inbox.ru",
+            "domain:list.ru",
+            "domain:internet.ru",
+            "domain:vk.com",
+            "domain:vk.ru",
+            "domain:vk.me",
+            "domain:vkvideo.ru",
+            "domain:ok.ru",
+            "domain:okcdn.ru",
+            "domain:odkl.ru",
+            "domain:mycdn.me",
+            "domain:dzen.ru",
+            "domain:rutube.ru",
+            "domain:ria.ru",
+            "domain:rbc.ru",
+            "domain:lenta.ru",
+            "domain:kp.ru",
+            "domain:rg.ru",
+            "domain:tass.ru",
+            "domain:rt.com",
+            "domain:1tv.ru",
+            "domain:vgtrk.ru",
+            "domain:smotrim.ru",
+            "domain:kinopoisk.ru",
+            "domain:ivi.ru",
+            "domain:okko.tv",
+            "domain:more.tv",
+            "domain:premier.one",
+            "domain:wink.ru",
+            "domain:litres.ru",
+            "domain:ozon.ru",
+            "domain:ozon.by",
+            "domain:ozon.com",
+            "domain:ozon.com.by",
+            "domain:ozon.com.kz",
+            "domain:ozon.kz",
+            "domain:ozon.tm",
+            "domain:ozone.ru",
+            "domain:ozonru.me",
+            "domain:ozonusercontent.com",
+            "domain:wildberries.ru",
+            "domain:wb.ru",
+            "domain:wbbasket.ru",
+            "domain:wb-basket.ru",
+            "domain:wbpay.ru",
+            "domain:paywb.com",
+            "domain:rwb.ru",
+            "domain:geobasket.ru",
+            "domain:wibes.ru",
+            "domain:avito.ru",
+            "domain:auto.ru",
+            "domain:drom.ru",
+            "domain:cian.ru",
+            "domain:domclick.ru",
+            "domain:mts.ru",
+            "domain:megafon.ru",
+            "domain:beeline.ru",
+            "domain:tele2.ru",
+            "domain:rostelecom.ru",
+            "domain:rt.ru",
+            "domain:yota.ru",
+            "domain:rasp.yandex.ru",
+            "domain:taxi.yandex.ru",
+            "domain:eda.yandex.ru",
+            "domain:lavka.yandex.ru",
+            "domain:market.yandex.ru",
+            "domain:travel.yandex.ru",
+            "domain:2gis.ru",
+            "domain:2gis.com",
+            "domain:rzd.ru",
+            "domain:aeroflot.ru",
+            "domain:s7.ru",
+            "domain:utair.ru",
+            "domain:pobeda.aero",
+            "domain:beru.ru",
+            "domain:aliexpress.ru",
+            "domain:joom.ru",
+            "domain:megamarket.ru",
+            "domain:vseinstrumenti.ru",
+            "domain:dns-shop.ru",
+            "domain:mvideo.ru",
+            "domain:eldorado.ru",
+            "domain:citilink.ru",
+            "domain:re-store.ru",
+            "domain:my.games",
+            "domain:vkplay.ru",
+            "domain:warface.ru",
+            "domain:allods.ru",
+            "domain:perfectworld.ru",
+            "domain:lesta.ru",
+            "domain:korabli.su",
+            "domain:tanki.su",
+            "domain:tanksblitz.ru",
+            "domain:wargaming.net",
+            "domain:1c.ru",
+            "domain:kaspersky.ru",
+            "domain:kaspersky.com",
+            "domain:drweb.ru",
+            "domain:eset.ru",
+            "domain:2ip.io",
+            "domain:2ip.ru",
+            "domain:ipinfo.io",
+            "domain:pusher.com",
+            "domain:live-video.net",
+            "domain:ttvnw.net",
+            "domain:twitch.tv",
+            "domain:nvidia.com",
+            "domain:donationalerts.com",
+            "domain:multimc.org",
+            "domain:habr.com",
+            "domain:3dnews.ru",
+            "domain:microsoft.com",
+            "domain:microsoftonline.com",
+            "domain:live.com",
+            "domain:minecraft.net",
+            "domain:xboxlive.com",
+            "domain:akamaitechnologies.com",
+            "domain:msi.com",
+            "domain:boosty.to",
+            "domain:reg.ru",
+            "domain:epicgames.dev",
+            "domain:epicgames.com",
+            "domain:unrealengine.com",
+            "domain:riotgames.com",
+            "domain:riotcdn.net",
+            "domain:leagueoflegends.com",
+            "domain:playvalorant.com",
+            "domain:marketplace.visualstudio.com",
+            "domain:steampowered.com",
+            "domain:steamcommunity.com",
+            "domain:steamusercontent.com",
+            "domain:steamstatic.com"
+          ]
+        },
+        {
+          "type": "field",
+          "outboundTag": "direct",
+          "ip": [
+            "geoip:private",
+            "geoip:ru"
+          ]
+        },
+        {
+          "type": "field",
+          "outboundTag": "direct",
+          "domain": [
+            "regexp:.*\\.ru$",
+            "regexp:.*\\.su$"
+          ]
+        },
+        {
+          "type": "field",
+          "balancerTag": "balancer-bl_selfsteal_providers-nl-ll",
+          "domain": [
+            "geosite:google-play",
+            "geosite:github",
+            "geosite:youtube",
+            "geosite:telegram",
+            "domain:instagram.com",
+            "domain:facebook.com",
+            "domain:x.com",
+            "domain:twitter.com"
+          ]
+        },
+        {
+          "type": "field",
+          "balancerTag": "balancer-bl_selfsteal_providers-nl-ll",
+          "network": "tcp,udp"
+        }
+      ]
+    }
+  },
+  {
     "remarks": "🇵🇱 🔌🔐 Польша",
     "dns": {
       "hosts": {
@@ -3595,37 +2671,6 @@
     "outbounds": [
       {
         "tag": "srv-pl-1",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "666c5ax.pl7.nodegate.club",
-              "port": 443,
-              "users": [
-                {
-                  "id": "fa68695f-0b9a-444b-9c7a-654cdc44203d",
-                  "encryption": "none",
-                  "level": 8,
-                  "security": "auto"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "666c5ax.pl7.nodegate.club",
-            "fingerprint": "firefox",
-            "publicKey": "yNaYpFyMOz-IXCl_EeN5MNsjnfp7UD8Kln05HQbA90Q",
-            "shortId": "46ec3354b646c793",
-            "show": false
-          }
-        }
-      },
-      {
-        "tag": "srv-pl-2",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -4028,74 +3073,6 @@
         "settings": {
           "vnext": [
             {
-              "address": "9b7598x.fi15.nodegate.club",
-              "port": 443,
-              "users": [
-                {
-                  "id": "7789434d-eaf7-46f6-9105-0875980204b6",
-                  "encryption": "none",
-                  "level": 8,
-                  "security": "auto"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "9b7598x.fi15.nodegate.club",
-            "fingerprint": "firefox",
-            "publicKey": "m1gz47AwR88BJOO97PLQemjQAaeiUfqK3B-84q9UEAI",
-            "shortId": "a3208fca3875a83b",
-            "show": false
-          },
-          "xhttpSettings": {
-            "path": "/5dcd83784488",
-            "host": "9b7598x.fi15.nodegate.club",
-            "mode": "auto"
-          }
-        }
-      },
-      {
-        "tag": "srv-fi-2",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "6a51dft.fi15.nodegate.club",
-              "port": 443,
-              "users": [
-                {
-                  "id": "7789434d-eaf7-46f6-9105-0875980204b6",
-                  "encryption": "none",
-                  "level": 8,
-                  "security": "auto",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "6a51dft.fi15.nodegate.club",
-            "fingerprint": "firefox",
-            "publicKey": "MyAn98YQU4hrxxDWZfdmgqlpidVHSdkPPqNME6sIeFE",
-            "shortId": "6a4db4376b11b723",
-            "show": false
-          }
-        }
-      },
-      {
-        "tag": "srv-fi-3",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
               "address": "648bddt.fi6.hopnode.icu",
               "port": 443,
               "users": [
@@ -4494,15 +3471,49 @@
         "settings": {
           "vnext": [
             {
-              "address": "ideas-03.happier-link.com",
+              "address": "fcfb68g.nl28.nodegate.club",
               "port": 443,
               "users": [
                 {
-                  "id": "8f61d1d6-8e48-45f9-a0aa-700adf99a2f9",
+                  "id": "2da4ad05-f029-43a1-927c-fa50b817f2b5",
                   "encryption": "none",
                   "level": 8,
-                  "security": "auto",
-                  "flow": "xtls-rprx-vision"
+                  "security": "auto"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "fcfb68g.nl28.nodegate.club",
+            "fingerprint": "firefox",
+            "publicKey": "_3KAzl_eW7p1PXOdYMulQQvFTcXOv3UK9l3iZjCIlXs",
+            "shortId": "69168c6957418f5a",
+            "show": false
+          },
+          "grpcSettings": {
+            "serviceName": "8cafe89a2a70",
+            "multiMode": false
+          }
+        }
+      },
+      {
+        "tag": "srv-bs-2",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "c3c488t.de27.hopnode.icu",
+              "port": 443,
+              "users": [
+                {
+                  "id": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
+                  "encryption": "none",
+                  "level": 8,
+                  "security": "auto"
                 }
               ]
             }
@@ -4512,10 +3523,10 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "ideas-03.happier-link.com",
+            "serverName": "c3c488t.de27.hopnode.icu",
             "fingerprint": "firefox",
-            "publicKey": "5HqXMvx6_6yzhdNk0HRP7HuZptMj2xgAQePGrw90n1Q",
-            "shortId": "e5089ce002f71651",
+            "publicKey": "Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg",
+            "shortId": "755b0495328ac861",
             "show": false
           }
         }
@@ -4858,8 +3869,8 @@
         "settings": {
           "accounts": [
             {
-              "pass": "O1vhss@#HgUULDWl",
-              "user": "user_067c6a5c"
+              "pass": "RrUzzJqhlwZ&xg6Y",
+              "user": "user_a7694393"
             }
           ],
           "auth": "password",
@@ -5193,7 +4204,7 @@
     "stats": {}
   },
   {
-    "remarks": "🇧🇸 ⚡ Эщкерия | [🏳️LTE]",
+    "remarks": "🇷🇺 🔥 Россия | [🏳️LTE]",
     "dns": {
       "hosts": {
         "domain:googleapis.cn": "googleapis.com"
@@ -5254,8 +4265,8 @@
         "settings": {
           "accounts": [
             {
-              "pass": "LJxHt^S4#SLZ&T3I",
-              "user": "user_6879741c"
+              "pass": "1og2xufH6q3Y#phE",
+              "user": "user_766d5f99"
             }
           ],
           "auth": "password",
@@ -5282,11 +4293,416 @@
         "settings": {
           "vnext": [
             {
-              "address": "153.76.163.152",
-              "port": 8443,
+              "address": "201.51.12.98",
+              "port": 443,
               "users": [
                 {
-                  "id": "d6517c1d-f348-4435-a82d-a8c0f6ceef5a",
+                  "id": "38308ff1-5aa9-494f-a25a-0f2870d56b3e",
+                  "encryption": "none",
+                  "level": 8,
+                  "security": "auto"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "grpc",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "vps3.nemnogogo.com",
+            "show": false
+          },
+          "grpcSettings": {
+            "serviceName": "mobile.api.Event",
+            "multiMode": false
+          }
+        }
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      },
+      {
+        "tag": "block",
+        "protocol": "blackhole"
+      }
+    ],
+    "routing": {
+      "domainStrategy": "IPIfNonMatch",
+      "rules": [
+        {
+          "ip": [
+            "77.88.8.8"
+          ],
+          "outboundTag": "direct",
+          "port": "53"
+        },
+        {
+          "ip": [
+            "8.8.8.8"
+          ],
+          "outboundTag": "direct",
+          "port": "53"
+        },
+        {
+          "ip": [
+            "10.0.0.0/8",
+            "172.16.0.0/12",
+            "192.168.0.0/16",
+            "169.254.0.0/16",
+            "224.0.0.0/4",
+            "255.255.255.255"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "outboundTag": "block",
+          "domain": [
+            "geosite:category-ads-all"
+          ]
+        },
+        {
+          "type": "field",
+          "outboundTag": "direct",
+          "domain": [
+            "geosite:category-ru",
+            "geosite:private",
+            "geosite:microsoft",
+            "geosite:apple",
+            "geosite:steam",
+            "geosite:epicgames",
+            "geosite:riot",
+            "geosite:category-gov-ru",
+            "domain:ru",
+            "domain:su",
+            "domain:xn--p1ai",
+            "domain:gosuslugi.ru",
+            "domain:nalog.ru",
+            "domain:nalog.gov.ru",
+            "domain:lkfl2.nalog.ru",
+            "domain:lknpd.nalog.ru",
+            "domain:mos.ru",
+            "domain:gov.ru",
+            "domain:gov.spb.ru",
+            "domain:government.ru",
+            "domain:kremlin.ru",
+            "domain:premier.gov.ru",
+            "domain:mid.ru",
+            "domain:mvd.ru",
+            "domain:rkn.gov.ru",
+            "domain:roskomnadzor.ru",
+            "domain:spb.ru",
+            "domain:sberbank.ru",
+            "domain:sber.ru",
+            "domain:sberbank.com",
+            "domain:online.sberbank.ru",
+            "domain:sbermobile.ru",
+            "domain:sbermegamarket.ru",
+            "domain:vtb.ru",
+            "domain:alfabank.ru",
+            "domain:tinkoff.ru",
+            "domain:tbank.ru",
+            "domain:tbank-online.com",
+            "domain:cdn-tinkoff.ru",
+            "domain:gazprombank.ru",
+            "domain:gpb.ru",
+            "domain:psbank.ru",
+            "domain:rshb.ru",
+            "domain:open.ru",
+            "domain:raiffeisen.ru",
+            "domain:rosbank.ru",
+            "domain:mkb.ru",
+            "domain:sovcombank.ru",
+            "domain:domrf.ru",
+            "domain:abr.ru",
+            "domain:bankline.ru",
+            "domain:mtsdengi.ru",
+            "domain:dbo-dengi.online",
+            "domain:tochka.com",
+            "domain:tochka-tech.com",
+            "domain:yandex.ru",
+            "domain:yandex.net",
+            "domain:yandex.com",
+            "domain:yandex.kz",
+            "domain:ya.ru",
+            "domain:mail.ru",
+            "domain:bk.ru",
+            "domain:inbox.ru",
+            "domain:list.ru",
+            "domain:internet.ru",
+            "domain:vk.com",
+            "domain:vk.ru",
+            "domain:vk.me",
+            "domain:vkvideo.ru",
+            "domain:ok.ru",
+            "domain:okcdn.ru",
+            "domain:odkl.ru",
+            "domain:mycdn.me",
+            "domain:dzen.ru",
+            "domain:rutube.ru",
+            "domain:ria.ru",
+            "domain:rbc.ru",
+            "domain:lenta.ru",
+            "domain:kp.ru",
+            "domain:rg.ru",
+            "domain:tass.ru",
+            "domain:rt.com",
+            "domain:1tv.ru",
+            "domain:vgtrk.ru",
+            "domain:smotrim.ru",
+            "domain:kinopoisk.ru",
+            "domain:ivi.ru",
+            "domain:okko.tv",
+            "domain:more.tv",
+            "domain:premier.one",
+            "domain:wink.ru",
+            "domain:litres.ru",
+            "domain:ozon.ru",
+            "domain:ozon.by",
+            "domain:ozon.com",
+            "domain:ozon.com.by",
+            "domain:ozon.com.kz",
+            "domain:ozon.kz",
+            "domain:ozon.tm",
+            "domain:ozone.ru",
+            "domain:ozonru.me",
+            "domain:ozonusercontent.com",
+            "domain:wildberries.ru",
+            "domain:wb.ru",
+            "domain:wbbasket.ru",
+            "domain:wb-basket.ru",
+            "domain:wbpay.ru",
+            "domain:paywb.com",
+            "domain:rwb.ru",
+            "domain:geobasket.ru",
+            "domain:wibes.ru",
+            "domain:avito.ru",
+            "domain:auto.ru",
+            "domain:drom.ru",
+            "domain:cian.ru",
+            "domain:domclick.ru",
+            "domain:mts.ru",
+            "domain:megafon.ru",
+            "domain:beeline.ru",
+            "domain:tele2.ru",
+            "domain:rostelecom.ru",
+            "domain:rt.ru",
+            "domain:yota.ru",
+            "domain:rasp.yandex.ru",
+            "domain:taxi.yandex.ru",
+            "domain:eda.yandex.ru",
+            "domain:lavka.yandex.ru",
+            "domain:market.yandex.ru",
+            "domain:travel.yandex.ru",
+            "domain:2gis.ru",
+            "domain:2gis.com",
+            "domain:rzd.ru",
+            "domain:aeroflot.ru",
+            "domain:s7.ru",
+            "domain:utair.ru",
+            "domain:pobeda.aero",
+            "domain:beru.ru",
+            "domain:aliexpress.ru",
+            "domain:joom.ru",
+            "domain:megamarket.ru",
+            "domain:vseinstrumenti.ru",
+            "domain:dns-shop.ru",
+            "domain:mvideo.ru",
+            "domain:eldorado.ru",
+            "domain:citilink.ru",
+            "domain:re-store.ru",
+            "domain:my.games",
+            "domain:vkplay.ru",
+            "domain:warface.ru",
+            "domain:allods.ru",
+            "domain:perfectworld.ru",
+            "domain:lesta.ru",
+            "domain:korabli.su",
+            "domain:tanki.su",
+            "domain:tanksblitz.ru",
+            "domain:wargaming.net",
+            "domain:1c.ru",
+            "domain:kaspersky.ru",
+            "domain:kaspersky.com",
+            "domain:drweb.ru",
+            "domain:eset.ru",
+            "domain:2ip.io",
+            "domain:2ip.ru",
+            "domain:ipinfo.io",
+            "domain:pusher.com",
+            "domain:live-video.net",
+            "domain:ttvnw.net",
+            "domain:twitch.tv",
+            "domain:nvidia.com",
+            "domain:donationalerts.com",
+            "domain:multimc.org",
+            "domain:habr.com",
+            "domain:3dnews.ru",
+            "domain:microsoft.com",
+            "domain:microsoftonline.com",
+            "domain:live.com",
+            "domain:minecraft.net",
+            "domain:xboxlive.com",
+            "domain:akamaitechnologies.com",
+            "domain:msi.com",
+            "domain:boosty.to",
+            "domain:reg.ru",
+            "domain:epicgames.dev",
+            "domain:epicgames.com",
+            "domain:unrealengine.com",
+            "domain:riotgames.com",
+            "domain:riotcdn.net",
+            "domain:leagueoflegends.com",
+            "domain:playvalorant.com",
+            "domain:marketplace.visualstudio.com",
+            "domain:steampowered.com",
+            "domain:steamcommunity.com",
+            "domain:steamusercontent.com",
+            "domain:steamstatic.com"
+          ]
+        },
+        {
+          "type": "field",
+          "outboundTag": "direct",
+          "ip": [
+            "geoip:private",
+            "geoip:ru"
+          ]
+        },
+        {
+          "type": "field",
+          "outboundTag": "proxy",
+          "domain": [
+            "geosite:google-play",
+            "geosite:github",
+            "geosite:youtube",
+            "geosite:telegram",
+            "domain:instagram.com",
+            "domain:facebook.com",
+            "domain:x.com",
+            "domain:twitter.com"
+          ]
+        },
+        {
+          "type": "field",
+          "outboundTag": "proxy",
+          "network": "tcp,udp"
+        }
+      ]
+    },
+    "policy": {
+      "levels": {
+        "8": {
+          "connIdle": 300,
+          "downlinkOnly": 1,
+          "handshake": 4,
+          "uplinkOnly": 1
+        }
+      },
+      "system": {
+        "statsOutboundUplink": true,
+        "statsOutboundDownlink": true
+      }
+    },
+    "stats": {}
+  },
+  {
+    "remarks": "🇳🇱 ⚡ Нидерланды | [🏳️LTE]",
+    "dns": {
+      "hosts": {
+        "domain:googleapis.cn": "googleapis.com"
+      },
+      "queryStrategy": "UseIP",
+      "fakeDns": {
+        "pools": [
+          {
+            "ipPool": "198.18.0.0/15",
+            "lruSize": 65535
+          }
+        ],
+        "poolSize": 65535,
+        "cleanupInterval": 60
+      },
+      "servers": [
+        {
+          "address": "77.88.8.8",
+          "domains": [
+            "geosite:category-ru",
+            "geosite:private",
+            "domain:ru",
+            "domain:su",
+            "domain:xn--p1ai"
+          ],
+          "expectIPs": [
+            "geoip:ru",
+            "geoip:private"
+          ],
+          "skipFallback": true
+        },
+        {
+          "address": "https://8.8.8.8",
+          "domains": [
+            "geosite:geolocation-!cn"
+          ],
+          "skipFallback": true
+        },
+        {
+          "address": "https://1.1.1.1",
+          "skipFallback": true
+        },
+        {
+          "address": "77.88.8.8",
+          "skipFallback": true
+        },
+        {
+          "address": "8.8.8.8",
+          "skipFallback": true
+        }
+      ]
+    },
+    "inbounds": [
+      {
+        "listen": "127.0.0.1",
+        "port": 10808,
+        "protocol": "socks",
+        "settings": {
+          "accounts": [
+            {
+              "pass": "irCAAChE*vtgyCdw",
+              "user": "user_2494c7e8"
+            }
+          ],
+          "auth": "password",
+          "udp": true,
+          "userLevel": 8
+        },
+        "sniffing": {
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ],
+          "enabled": true,
+          "routeOnly": true,
+          "metadataOnly": false
+        },
+        "tag": "socks"
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "proxy",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "cdn-mow2.xecox.com",
+              "port": 2053,
+              "users": [
+                {
+                  "id": "caae1933-40df-4835-914b-28548e98e320",
                   "encryption": "none",
                   "level": 8,
                   "security": "auto"
@@ -5299,16 +4715,16 @@
           "network": "xhttp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "gitlab.global-parts.su",
+            "serverName": "cdn-ams1.xecox.com",
             "fingerprint": "firefox",
-            "publicKey": "FcDaOlzBRUDkSwLpXZQGRc1hUF3nZLJi090BAU3AAEs",
-            "shortId": "6b447af6e74fab0d",
+            "publicKey": "s_-S_I1J2Y8qE6pq5_JjumaaajmO59f5AnMUj5EyunE",
+            "shortId": "6e73f574962fd13b",
             "show": false
           },
           "xhttpSettings": {
-            "path": null,
-            "host": "gitlab.global-parts.su",
-            "mode": "stream-one",
+            "path": "/cdn-edge",
+            "host": "cdn-ams1.xecox.com",
+            "mode": "auto",
             "scMaxConcurrentPosts": "10",
             "scMaxEachPostBytes": "1000000",
             "scMinPostsIntervalMs": "30"
@@ -5666,8 +5082,8 @@
         "settings": {
           "accounts": [
             {
-              "pass": "%NxHF1N0hj84sS#t",
-              "user": "user_88c92b31"
+              "pass": "49qvzdpaDq#&4Dcc",
+              "user": "user_a7afed9b"
             }
           ],
           "auth": "password",
@@ -6067,8 +5483,8 @@
         "settings": {
           "accounts": [
             {
-              "pass": "v4cJH6VJWO9JufPo",
-              "user": "user_1af9ce2c"
+              "pass": "NAvttP23^q1^1CXd",
+              "user": "user_0bea1343"
             }
           ],
           "auth": "password",
@@ -6095,11 +5511,412 @@
         "settings": {
           "vnext": [
             {
-              "address": "153.76.163.152",
-              "port": 8443,
+              "address": "212.41.28.104",
+              "port": 443,
               "users": [
                 {
-                  "id": "d6517c1d-f348-4435-a82d-a8c0f6ceef5a",
+                  "id": "00000000-0000-0001-0000-000000000000",
+                  "encryption": "none",
+                  "level": 8,
+                  "security": "auto"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "akzvjfpucditncujua.fcloudservices.site",
+            "show": false
+          }
+        }
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      },
+      {
+        "tag": "block",
+        "protocol": "blackhole"
+      }
+    ],
+    "routing": {
+      "domainStrategy": "IPIfNonMatch",
+      "rules": [
+        {
+          "ip": [
+            "77.88.8.8"
+          ],
+          "outboundTag": "direct",
+          "port": "53"
+        },
+        {
+          "ip": [
+            "8.8.8.8"
+          ],
+          "outboundTag": "direct",
+          "port": "53"
+        },
+        {
+          "ip": [
+            "10.0.0.0/8",
+            "172.16.0.0/12",
+            "192.168.0.0/16",
+            "169.254.0.0/16",
+            "224.0.0.0/4",
+            "255.255.255.255"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "outboundTag": "block",
+          "domain": [
+            "geosite:category-ads-all"
+          ]
+        },
+        {
+          "type": "field",
+          "outboundTag": "direct",
+          "domain": [
+            "geosite:category-ru",
+            "geosite:private",
+            "geosite:microsoft",
+            "geosite:apple",
+            "geosite:steam",
+            "geosite:epicgames",
+            "geosite:riot",
+            "geosite:category-gov-ru",
+            "domain:ru",
+            "domain:su",
+            "domain:xn--p1ai",
+            "domain:gosuslugi.ru",
+            "domain:nalog.ru",
+            "domain:nalog.gov.ru",
+            "domain:lkfl2.nalog.ru",
+            "domain:lknpd.nalog.ru",
+            "domain:mos.ru",
+            "domain:gov.ru",
+            "domain:gov.spb.ru",
+            "domain:government.ru",
+            "domain:kremlin.ru",
+            "domain:premier.gov.ru",
+            "domain:mid.ru",
+            "domain:mvd.ru",
+            "domain:rkn.gov.ru",
+            "domain:roskomnadzor.ru",
+            "domain:spb.ru",
+            "domain:sberbank.ru",
+            "domain:sber.ru",
+            "domain:sberbank.com",
+            "domain:online.sberbank.ru",
+            "domain:sbermobile.ru",
+            "domain:sbermegamarket.ru",
+            "domain:vtb.ru",
+            "domain:alfabank.ru",
+            "domain:tinkoff.ru",
+            "domain:tbank.ru",
+            "domain:tbank-online.com",
+            "domain:cdn-tinkoff.ru",
+            "domain:gazprombank.ru",
+            "domain:gpb.ru",
+            "domain:psbank.ru",
+            "domain:rshb.ru",
+            "domain:open.ru",
+            "domain:raiffeisen.ru",
+            "domain:rosbank.ru",
+            "domain:mkb.ru",
+            "domain:sovcombank.ru",
+            "domain:domrf.ru",
+            "domain:abr.ru",
+            "domain:bankline.ru",
+            "domain:mtsdengi.ru",
+            "domain:dbo-dengi.online",
+            "domain:tochka.com",
+            "domain:tochka-tech.com",
+            "domain:yandex.ru",
+            "domain:yandex.net",
+            "domain:yandex.com",
+            "domain:yandex.kz",
+            "domain:ya.ru",
+            "domain:mail.ru",
+            "domain:bk.ru",
+            "domain:inbox.ru",
+            "domain:list.ru",
+            "domain:internet.ru",
+            "domain:vk.com",
+            "domain:vk.ru",
+            "domain:vk.me",
+            "domain:vkvideo.ru",
+            "domain:ok.ru",
+            "domain:okcdn.ru",
+            "domain:odkl.ru",
+            "domain:mycdn.me",
+            "domain:dzen.ru",
+            "domain:rutube.ru",
+            "domain:ria.ru",
+            "domain:rbc.ru",
+            "domain:lenta.ru",
+            "domain:kp.ru",
+            "domain:rg.ru",
+            "domain:tass.ru",
+            "domain:rt.com",
+            "domain:1tv.ru",
+            "domain:vgtrk.ru",
+            "domain:smotrim.ru",
+            "domain:kinopoisk.ru",
+            "domain:ivi.ru",
+            "domain:okko.tv",
+            "domain:more.tv",
+            "domain:premier.one",
+            "domain:wink.ru",
+            "domain:litres.ru",
+            "domain:ozon.ru",
+            "domain:ozon.by",
+            "domain:ozon.com",
+            "domain:ozon.com.by",
+            "domain:ozon.com.kz",
+            "domain:ozon.kz",
+            "domain:ozon.tm",
+            "domain:ozone.ru",
+            "domain:ozonru.me",
+            "domain:ozonusercontent.com",
+            "domain:wildberries.ru",
+            "domain:wb.ru",
+            "domain:wbbasket.ru",
+            "domain:wb-basket.ru",
+            "domain:wbpay.ru",
+            "domain:paywb.com",
+            "domain:rwb.ru",
+            "domain:geobasket.ru",
+            "domain:wibes.ru",
+            "domain:avito.ru",
+            "domain:auto.ru",
+            "domain:drom.ru",
+            "domain:cian.ru",
+            "domain:domclick.ru",
+            "domain:mts.ru",
+            "domain:megafon.ru",
+            "domain:beeline.ru",
+            "domain:tele2.ru",
+            "domain:rostelecom.ru",
+            "domain:rt.ru",
+            "domain:yota.ru",
+            "domain:rasp.yandex.ru",
+            "domain:taxi.yandex.ru",
+            "domain:eda.yandex.ru",
+            "domain:lavka.yandex.ru",
+            "domain:market.yandex.ru",
+            "domain:travel.yandex.ru",
+            "domain:2gis.ru",
+            "domain:2gis.com",
+            "domain:rzd.ru",
+            "domain:aeroflot.ru",
+            "domain:s7.ru",
+            "domain:utair.ru",
+            "domain:pobeda.aero",
+            "domain:beru.ru",
+            "domain:aliexpress.ru",
+            "domain:joom.ru",
+            "domain:megamarket.ru",
+            "domain:vseinstrumenti.ru",
+            "domain:dns-shop.ru",
+            "domain:mvideo.ru",
+            "domain:eldorado.ru",
+            "domain:citilink.ru",
+            "domain:re-store.ru",
+            "domain:my.games",
+            "domain:vkplay.ru",
+            "domain:warface.ru",
+            "domain:allods.ru",
+            "domain:perfectworld.ru",
+            "domain:lesta.ru",
+            "domain:korabli.su",
+            "domain:tanki.su",
+            "domain:tanksblitz.ru",
+            "domain:wargaming.net",
+            "domain:1c.ru",
+            "domain:kaspersky.ru",
+            "domain:kaspersky.com",
+            "domain:drweb.ru",
+            "domain:eset.ru",
+            "domain:2ip.io",
+            "domain:2ip.ru",
+            "domain:ipinfo.io",
+            "domain:pusher.com",
+            "domain:live-video.net",
+            "domain:ttvnw.net",
+            "domain:twitch.tv",
+            "domain:nvidia.com",
+            "domain:donationalerts.com",
+            "domain:multimc.org",
+            "domain:habr.com",
+            "domain:3dnews.ru",
+            "domain:microsoft.com",
+            "domain:microsoftonline.com",
+            "domain:live.com",
+            "domain:minecraft.net",
+            "domain:xboxlive.com",
+            "domain:akamaitechnologies.com",
+            "domain:msi.com",
+            "domain:boosty.to",
+            "domain:reg.ru",
+            "domain:epicgames.dev",
+            "domain:epicgames.com",
+            "domain:unrealengine.com",
+            "domain:riotgames.com",
+            "domain:riotcdn.net",
+            "domain:leagueoflegends.com",
+            "domain:playvalorant.com",
+            "domain:marketplace.visualstudio.com",
+            "domain:steampowered.com",
+            "domain:steamcommunity.com",
+            "domain:steamusercontent.com",
+            "domain:steamstatic.com"
+          ]
+        },
+        {
+          "type": "field",
+          "outboundTag": "direct",
+          "ip": [
+            "geoip:private",
+            "geoip:ru"
+          ]
+        },
+        {
+          "type": "field",
+          "outboundTag": "proxy",
+          "domain": [
+            "geosite:google-play",
+            "geosite:github",
+            "geosite:youtube",
+            "geosite:telegram",
+            "domain:instagram.com",
+            "domain:facebook.com",
+            "domain:x.com",
+            "domain:twitter.com"
+          ]
+        },
+        {
+          "type": "field",
+          "outboundTag": "proxy",
+          "network": "tcp,udp"
+        }
+      ]
+    },
+    "policy": {
+      "levels": {
+        "8": {
+          "connIdle": 300,
+          "downlinkOnly": 1,
+          "handshake": 4,
+          "uplinkOnly": 1
+        }
+      },
+      "system": {
+        "statsOutboundUplink": true,
+        "statsOutboundDownlink": true
+      }
+    },
+    "stats": {}
+  },
+  {
+    "remarks": "🇧🇸 ⚡ Эщкерия | [🏳️LTE]",
+    "dns": {
+      "hosts": {
+        "domain:googleapis.cn": "googleapis.com"
+      },
+      "queryStrategy": "UseIP",
+      "fakeDns": {
+        "pools": [
+          {
+            "ipPool": "198.18.0.0/15",
+            "lruSize": 65535
+          }
+        ],
+        "poolSize": 65535,
+        "cleanupInterval": 60
+      },
+      "servers": [
+        {
+          "address": "77.88.8.8",
+          "domains": [
+            "geosite:category-ru",
+            "geosite:private",
+            "domain:ru",
+            "domain:su",
+            "domain:xn--p1ai"
+          ],
+          "expectIPs": [
+            "geoip:ru",
+            "geoip:private"
+          ],
+          "skipFallback": true
+        },
+        {
+          "address": "https://8.8.8.8",
+          "domains": [
+            "geosite:geolocation-!cn"
+          ],
+          "skipFallback": true
+        },
+        {
+          "address": "https://1.1.1.1",
+          "skipFallback": true
+        },
+        {
+          "address": "77.88.8.8",
+          "skipFallback": true
+        },
+        {
+          "address": "8.8.8.8",
+          "skipFallback": true
+        }
+      ]
+    },
+    "inbounds": [
+      {
+        "listen": "127.0.0.1",
+        "port": 10808,
+        "protocol": "socks",
+        "settings": {
+          "accounts": [
+            {
+              "pass": "pF5l!boiBhDHeW&J",
+              "user": "user_4e5fcb8a"
+            }
+          ],
+          "auth": "password",
+          "udp": true,
+          "userLevel": 8
+        },
+        "sniffing": {
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ],
+          "enabled": true,
+          "routeOnly": true,
+          "metadataOnly": false
+        },
+        "tag": "socks"
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "proxy",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "31.129.97.113",
+              "port": 2053,
+              "users": [
+                {
+                  "id": "6260affa-b5c5-4bf5-9968-a172032ffd5d",
                   "encryption": "none",
                   "level": 8,
                   "security": "auto"
@@ -6112,15 +5929,15 @@
           "network": "xhttp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "gitlab.global-parts.su",
+            "serverName": "ee2.edge-sync.one",
             "fingerprint": "firefox",
-            "publicKey": "FcDaOlzBRUDkSwLpXZQGRc1hUF3nZLJi090BAU3AAEs",
-            "shortId": "6b447af6e74fab0d",
+            "publicKey": "Ez3-fPtDXbGGp3lIFN1fkufiRlPvpJXIz1pHe4rDYAI",
+            "shortId": "2647678ef554d039",
             "show": false
           },
           "xhttpSettings": {
-            "path": null,
-            "host": "gitlab.global-parts.su",
+            "path": "/api/v2/state",
+            "host": "ee2.edge-sync.one",
             "mode": "stream-one",
             "scMaxConcurrentPosts": "10",
             "scMaxEachPostBytes": "1000000",
